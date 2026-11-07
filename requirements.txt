@@ -1,0 +1,13 @@
+Libraries:
+pandas
+numpy
+matplotlib
+seaborn
+jupyter
+pytest
+psutil
+mlxtend
+kaggle
+
+Dataset:(data folder)
+https://www.kaggle.com/datasets/psparks/instacart-market-basket-analysis
