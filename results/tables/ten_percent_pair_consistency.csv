@@ -1,0 +1,4 @@
+algorithm,frequent_pairs,matches_apriori_pairs_and_counts
+Apriori,1910,True
+PCY,1910,True
+FP-Growth,1910,True

@@ -1,0 +1,2 @@
+total_rules,filtered_rules,support_calculation_valid,confidence_calculation_valid,lift_calculation_valid,filtered_rules_meet_thresholds
+3820,2309,True,True,True,True

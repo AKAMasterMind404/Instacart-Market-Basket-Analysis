@@ -1,0 +1,12 @@
+metric,value
+10_percent_sample_baskets,322065.0
+unique_products_in_catalog,49688.0
+frequent_pairs_10_percent,1910.0
+association_rules_generated,3820.0
+association_rules_after_filtering,2309.0
+minimum_confidence,0.05
+minimum_lift,1.0
+memory_budget_gib,4.0
+lowest_completed_support_pct_apriori,0.00015625
+lowest_completed_support_pct_fp_growth,0.01
+lowest_completed_support_pct_pcy,0.00015625

@@ -1,0 +1,4 @@
+algorithm,lowest_completed_support_pct,runtime_median_seconds,peak_rss_median_mb,frequent_pair_count,completed_runs
+Apriori,0.00015625,32.63321940001333,965.83203125,9724423.0,3
+FP-Growth,0.01,56.370227799983695,3514.0234375,57400.0,3
+PCY,0.00015625,47.54896360001294,967.6640625,9724423.0,3

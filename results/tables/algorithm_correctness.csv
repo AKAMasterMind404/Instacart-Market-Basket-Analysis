@@ -1,0 +1,5 @@
+dataset,algorithms_completed,completed_algorithm_count,frequent_pair_counts,matching_pair_digests,all_expected_runs_completed
+10%,"Apriori, PCY, FP-Growth",3,1910,True,True
+25%,"Apriori, PCY, FP-Growth",3,1889,True,True
+50%,"Apriori, PCY, FP-Growth",3,1879,True,True
+100%,"Apriori, PCY",2,1883,True,True

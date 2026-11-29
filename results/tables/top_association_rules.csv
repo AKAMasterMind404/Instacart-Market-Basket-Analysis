@@ -1,0 +1,21 @@
+antecedent,consequent,pair_count,support_pct,confidence_pct,lift
+Lemon Sparkling Water,Grapefruit Sparkling Water,347,0.10774222594817817,37.513513513513516,82.0773758813161
+Grapefruit Sparkling Water,Lemon Sparkling Water,347,0.10774222594817817,23.57336956521739,82.0773758813161
+Non Fat Raspberry Yogurt,Icelandic Style Skyr Blueberry Non-fat Yogurt,741,0.2300777793302594,45.515970515970515,75.17487714987715
+Icelandic Style Skyr Blueberry Non-fat Yogurt,Non Fat Raspberry Yogurt,741,0.2300777793302594,38.0,75.17487714987715
+Non Fat Acai & Mixed Berries Yogurt,Icelandic Style Skyr Blueberry Non-fat Yogurt,394,0.12233555338208126,45.131729667812145,74.54025905366112
+Icelandic Style Skyr Blueberry Non-fat Yogurt,Non Fat Acai & Mixed Berries Yogurt,394,0.12233555338208126,20.205128205128204,74.54025905366112
+Nonfat Icelandic Style Strawberry Yogurt,Icelandic Style Skyr Blueberry Non-fat Yogurt,462,0.1434493037119836,43.58490566037736,71.9855007256894
+Icelandic Style Skyr Blueberry Non-fat Yogurt,Nonfat Icelandic Style Strawberry Yogurt,462,0.1434493037119836,23.692307692307693,71.9855007256894
+Nonfat Icelandic Style Strawberry Yogurt,Non Fat Raspberry Yogurt,380,0.11798860478474842,35.84905660377358,70.91969542441241
+Non Fat Raspberry Yogurt,Nonfat Icelandic Style Strawberry Yogurt,380,0.11798860478474842,23.34152334152334,70.91969542441241
+Nonfat Icelandic Style Strawberry Yogurt,Vanilla Skyr Nonfat Yogurt,392,0.12171456072531943,36.9811320754717,64.03402312842361
+Vanilla Skyr Nonfat Yogurt,Nonfat Icelandic Style Strawberry Yogurt,392,0.12171456072531943,21.0752688172043,64.03402312842361
+Vanilla Skyr Nonfat Yogurt,Icelandic Style Skyr Blueberry Non-fat Yogurt,689,0.21393197025445176,37.04301075268817,61.1808064516129
+Icelandic Style Skyr Blueberry Non-fat Yogurt,Vanilla Skyr Nonfat Yogurt,689,0.21393197025445176,35.333333333333336,61.1808064516129
+Non Fat Raspberry Yogurt,Vanilla Skyr Nonfat Yogurt,494,0.15338518622017294,30.34398034398034,52.541580803677576
+Vanilla Skyr Nonfat Yogurt,Non Fat Raspberry Yogurt,494,0.15338518622017294,26.559139784946233,52.541580803677576
+Total 2% Lowfat Greek Strained Yogurt with Peach,Total 2% Lowfat Greek Strained Yogurt With Blueberry,674,0.20927452532873797,33.5490293678447,50.77522623757003
+Total 2% Lowfat Greek Strained Yogurt With Blueberry,Total 2% Lowfat Greek Strained Yogurt with Peach,674,0.20927452532873797,31.67293233082707,50.77522623757003
+Total 2% Lowfat Greek Strained Yogurt With Blueberry,Total 2% with Strawberry Lowfat Greek Strained Yogurt,988,0.3067703724403459,46.42857142857143,49.61187079344014
+Total 2% with Strawberry Lowfat Greek Strained Yogurt,Total 2% Lowfat Greek Strained Yogurt With Blueberry,988,0.3067703724403459,32.78035832780358,49.61187079344014
