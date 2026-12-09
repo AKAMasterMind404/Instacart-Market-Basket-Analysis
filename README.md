@@ -63,3 +63,7 @@ The generated outputs can be recreated by executing the notebooks in the specifi
 ## 5. Reproducibility
 
 The experiments use deterministic sampling with a fixed random seed. The same input dataset and execution environment should allow the generated samples, frequent itemsets, association rules, and benchmark results to be reproduced.
+
+### IMPORTANT NOTE
+The data folder contains truncated generated data for the sake of submission which is a sample of the generated outputs on the original system.
+The original dataset must still be downloaded to see the generation in action.
